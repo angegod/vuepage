@@ -1,6 +1,6 @@
 import type { CardSeriesItem } from "@/interface/card";
 
-let Card :CardSeriesItem[] = [
+let Card:CardSeriesItem[] = [
   {
     "seriesId": 1,
     "seriesName": "晨曦塔",
@@ -27,10 +27,10 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          38
+          41
         ],
         "roundTag": [
-          25
+          28
         ],
         "comboTag": [
           2
@@ -59,10 +59,10 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          38
+          41
         ],
         "roundTag": [
-          25
+          28
         ],
         "comboTag": [
           7
@@ -91,10 +91,10 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          38
+          41
         ],
         "roundTag": [
-          25
+          28
         ],
         "comboTag": [
           1
@@ -123,13 +123,13 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          27
+          30
         ],
         "roundTag": [
-          26
+          29
         ],
         "comboTag": [
-          27
+          30
         ],
         "PointEnter": 4
       },
@@ -156,11 +156,11 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          22
+          25
         ],
         "roundTag": [
-          58,
-          67
+          61,
+          70
         ],
         "comboTag": [
           2
@@ -190,14 +190,14 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          22
+          25
         ],
         "roundTag": [
           7,
-          54
+          57
         ],
         "comboTag": [
-          25
+          28
         ],
         "PointEnter": 6
       },
@@ -224,11 +224,11 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          22
+          25
         ],
         "roundTag": [
-          57,
-          67
+          60,
+          70
         ],
         "comboTag": [
           7
@@ -258,11 +258,11 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          22
+          25
         ],
         "roundTag": [
-          53,
-          68
+          56,
+          71
         ],
         "comboTag": [
           1
@@ -292,14 +292,14 @@ let Card :CardSeriesItem[] = [
           "蒼壁"
         ],
         "tag": [
-          22
+          25
         ],
         "roundTag": [
-          28,
-          68
+          31,
+          71
         ],
         "comboTag": [
-          38
+          41
         ],
         "PointEnter": 6
       },
@@ -327,15 +327,15 @@ let Card :CardSeriesItem[] = [
           "夏馬西牌"
         ],
         "tag": [
-          31
+          34
         ],
         "roundTag": [
           8,
-          60,
-          75
+          63,
+          78
         ],
         "comboTag": [
-          25
+          28
         ],
         "PointEnter": 8
       },
@@ -361,13 +361,13 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          38
+          41
         ],
         "roundTag": [
-          76
+          79
         ],
         "comboTag": [
-          59
+          62
         ],
         "PointEnter": 4
       },
@@ -393,10 +393,10 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          38
+          41
         ],
         "roundTag": [
-          78
+          81
         ],
         "comboTag": [
           3
@@ -425,13 +425,13 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          38
+          41
         ],
         "roundTag": [
-          79
+          82
         ],
         "comboTag": [
-          57
+          60
         ],
         "PointEnter": 4
       },
@@ -458,14 +458,14 @@ let Card :CardSeriesItem[] = [
           "華曦牌"
         ],
         "tag": [
-          43
+          46
         ],
         "roundTag": [
           3,
           9
         ],
         "comboTag": [
-          55
+          58
         ],
         "PointEnter": 6
       },
@@ -492,11 +492,11 @@ let Card :CardSeriesItem[] = [
           "緋音牌"
         ],
         "tag": [
-          42
+          45
         ],
         "roundTag": [
-          65,
-          71
+          68,
+          74
         ],
         "comboTag": [
           1
@@ -527,15 +527,15 @@ let Card :CardSeriesItem[] = [
           "龐貝"
         ],
         "tag": [
-          31
+          34
         ],
         "roundTag": [
           1,
           10,
-          54
+          57
         ],
         "comboTag": [
-          25
+          28
         ],
         "PointEnter": 8
       },
@@ -562,11 +562,11 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          22
+          25
         ],
         "roundTag": [
           11,
-          62
+          65
         ],
         "comboTag": [
           1
@@ -596,11 +596,11 @@ let Card :CardSeriesItem[] = [
           "恩莉兒牌"
         ],
         "tag": [
-          23
+          26
         ],
         "roundTag": [
-          65,
-          72
+          68,
+          75
         ],
         "comboTag": [
           7
@@ -629,13 +629,13 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          24
+          27
         ],
         "roundTag": [
           7
         ],
         "comboTag": [
-          38
+          41
         ],
         "PointEnter": 4
       },
@@ -668,18 +668,18 @@ let Card :CardSeriesItem[] = [
           "蚩尤"
         ],
         "tag": [
-          31
+          34
         ],
         "roundTag": [
           2,
           12,
-          70
+          73
         ],
         "comboTag": [
-          25,
-          82,
+          28,
           85,
-          87
+          88,
+          90
         ],
         "PointEnter": 8
       },
@@ -705,13 +705,13 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          35
+          38
         ],
         "roundTag": [
           10
         ],
         "comboTag": [
-          25
+          28
         ],
         "PointEnter": 4
       },
@@ -737,13 +737,13 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          36
+          39
         ],
         "roundTag": [
           3
         ],
         "comboTag": [
-          25
+          28
         ],
         "PointEnter": 4
       },
@@ -770,10 +770,10 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          33
+          36
         ],
         "roundTag": [
-          70
+          73
         ],
         "comboTag": [
           9,
@@ -806,15 +806,15 @@ let Card :CardSeriesItem[] = [
           "卑彌呼"
         ],
         "tag": [
-          39
+          42
         ],
         "roundTag": [
           1,
-          28
+          31
         ],
         "comboTag": [
           3,
-          25
+          28
         ],
         "PointEnter": 6
       },
@@ -843,16 +843,16 @@ let Card :CardSeriesItem[] = [
           "涅索伊"
         ],
         "tag": [
-          40
+          43
         ],
         "roundTag": [
           2,
-          38,
-          46
+          41,
+          49
         ],
         "comboTag": [
           10,
-          25
+          28
         ],
         "PointEnter": 6
       },
@@ -881,7 +881,7 @@ let Card :CardSeriesItem[] = [
           "拉普牌"
         ],
         "tag": [
-          31
+          34
         ],
         "roundTag": [
           4,
@@ -889,11 +889,11 @@ let Card :CardSeriesItem[] = [
           6,
           7,
           13,
-          56
+          59
         ],
         "comboTag": [
           8,
-          25
+          28
         ],
         "PointEnter": 8
       },
@@ -921,15 +921,15 @@ let Card :CardSeriesItem[] = [
           "刻琿"
         ],
         "tag": [
-          24
+          27
         ],
         "roundTag": [
-          29,
-          67
+          32,
+          70
         ],
         "comboTag": [
           1,
-          25
+          28
         ],
         "PointEnter": 6
       },
@@ -959,15 +959,15 @@ let Card :CardSeriesItem[] = [
           "方荼"
         ],
         "tag": [
-          27
+          30
         ],
         "roundTag": [
-          78
+          81
         ],
         "comboTag": [
-          83,
-          84,
-          87
+          86,
+          87,
+          90
         ],
         "PointEnter": 4
       },
@@ -994,11 +994,11 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          23
+          26
         ],
         "roundTag": [
-          61,
-          63
+          64,
+          66
         ],
         "comboTag": [
           3
@@ -1028,14 +1028,14 @@ let Card :CardSeriesItem[] = [
           "瑪米圖"
         ],
         "tag": [
-          31,
-          33
+          34,
+          36
         ],
         "roundTag": [
-          22
+          25
         ],
         "comboTag": [
-          30
+          33
         ],
         "PointEnter": 4
       },
@@ -1067,17 +1067,17 @@ let Card :CardSeriesItem[] = [
           "雪萊"
         ],
         "tag": [
-          50
+          53
         ],
         "roundTag": [
           10,
-          70
+          73
         ],
         "comboTag": [
-          25,
-          84,
-          86,
-          87
+          28,
+          87,
+          89,
+          90
         ],
         "PointEnter": 6
       },
@@ -1106,16 +1106,16 @@ let Card :CardSeriesItem[] = [
           "司路域"
         ],
         "tag": [
-          31
+          34
         ],
         "roundTag": [
           3,
-          29,
-          59
+          32,
+          62
         ],
         "comboTag": [
-          25,
-          89
+          28,
+          92
         ],
         "PointEnter": 8
       },
@@ -1141,13 +1141,13 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          24
+          27
         ],
         "roundTag": [
-          66
+          69
         ],
         "comboTag": [
-          25
+          28
         ],
         "PointEnter": 4
       },
@@ -1179,17 +1179,17 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          49
+          52
         ],
         "roundTag": [
           2,
-          25
+          28
         ],
         "comboTag": [
           16,
-          83,
           86,
-          88
+          89,
+          91
         ],
         "PointEnter": 6
       },
@@ -1216,14 +1216,14 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          22
+          25
         ],
         "roundTag": [
-          58,
-          80
+          61,
+          83
         ],
         "comboTag": [
-          25
+          28
         ],
         "PointEnter": 4
       },
@@ -1249,13 +1249,13 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          69
+          72
         ],
         "roundTag": [
-          38
+          41
         ],
         "comboTag": [
-          25
+          28
         ],
         "PointEnter": 4
       },
@@ -1288,18 +1288,18 @@ let Card :CardSeriesItem[] = [
           "大魔女"
         ],
         "tag": [
-          51
+          54
         ],
         "roundTag": [
-          22,
-          67,
-          68
+          25,
+          70,
+          71
         ],
         "comboTag": [
-          25,
-          84,
-          85,
-          88
+          28,
+          87,
+          88,
+          91
         ],
         "PointEnter": 6
       },
@@ -1328,16 +1328,16 @@ let Card :CardSeriesItem[] = [
           "砲響牌"
         ],
         "tag": [
-          31
+          34
         ],
         "roundTag": [
           11,
           14,
-          55
+          58
         ],
         "comboTag": [
           17,
-          25
+          28
         ],
         "PointEnter": 8
       },
@@ -1365,15 +1365,15 @@ let Card :CardSeriesItem[] = [
           "卡西爾"
         ],
         "tag": [
-          22
+          25
         ],
         "roundTag": [
-          38,
-          67
+          41,
+          70
         ],
         "comboTag": [
           10,
-          25
+          28
         ],
         "PointEnter": 6
       },
@@ -1400,14 +1400,14 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          31
+          34
         ],
         "roundTag": [
           9,
           15
         ],
         "comboTag": [
-          25
+          28
         ],
         "PointEnter": 4
       },
@@ -1439,17 +1439,17 @@ let Card :CardSeriesItem[] = [
           "德古拉"
         ],
         "tag": [
-          48
+          51
         ],
         "roundTag": [
-          29,
-          70
+          32,
+          73
         ],
         "comboTag": [
           16,
-          82,
-          86,
-          88
+          85,
+          89,
+          91
         ],
         "PointEnter": 6
       },
@@ -1477,15 +1477,15 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          35
+          38
         ],
         "roundTag": [
           1,
-          55,
-          56
+          58,
+          59
         ],
         "comboTag": [
-          25
+          28
         ],
         "PointEnter": 4
       },
@@ -1512,14 +1512,14 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          38
+          41
         ],
         "roundTag": [
           10,
-          61
+          64
         ],
         "comboTag": [
-          25
+          28
         ],
         "PointEnter": 4
       },
@@ -1553,18 +1553,18 @@ let Card :CardSeriesItem[] = [
           "一願牌"
         ],
         "tag": [
-          32
+          35
         ],
         "roundTag": [
           9,
-          72,
-          73
+          75,
+          76
         ],
         "comboTag": [
-          84,
-          85,
           87,
-          90
+          88,
+          90,
+          93
         ],
         "PointEnter": 8
       },
@@ -1591,14 +1591,14 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          24
+          27
         ],
         "roundTag": [
           2,
-          25
+          28
         ],
         "comboTag": [
-          27
+          30
         ],
         "PointEnter": 6
       },
@@ -1625,14 +1625,14 @@ let Card :CardSeriesItem[] = [
           "卡蜜拉牌"
         ],
         "tag": [
-          31
+          34
         ],
         "roundTag": [
-          70
+          73
         ],
         "comboTag": [
           12,
-          25
+          28
         ],
         "PointEnter": 4
       },
@@ -1662,8 +1662,8 @@ let Card :CardSeriesItem[] = [
           "阿圖姆牌"
         ],
         "tag": [
-          24,
-          52
+          27,
+          55
         ],
         "roundTag": [
           4,
@@ -1674,8 +1674,8 @@ let Card :CardSeriesItem[] = [
           17
         ],
         "comboTag": [
-          25,
-          91
+          28,
+          94
         ],
         "PointEnter": 8
       },
@@ -1703,11 +1703,11 @@ let Card :CardSeriesItem[] = [
           "妖刀"
         ],
         "tag": [
-          22
+          25
         ],
         "roundTag": [
-          57,
-          79
+          60,
+          82
         ],
         "comboTag": [
           8
@@ -1737,14 +1737,14 @@ let Card :CardSeriesItem[] = [
           "拿破崙"
         ],
         "tag": [
-          41
+          44
         ],
         "roundTag": [
-          70
+          73
         ],
         "comboTag": [
           12,
-          59
+          62
         ],
         "PointEnter": 6
       },
@@ -1771,14 +1771,14 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          23
+          26
         ],
         "roundTag": [
           2
         ],
         "comboTag": [
-          54,
-          56
+          57,
+          59
         ],
         "PointEnter": 4
       },
@@ -1806,15 +1806,15 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          45
+          48
         ],
         "roundTag": [
           10,
           16
         ],
         "comboTag": [
-          59,
-          92
+          62,
+          95
         ],
         "PointEnter": 6
       },
@@ -1843,16 +1843,16 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          69
+          72
         ],
         "roundTag": [
           3,
-          54,
-          55
+          57,
+          58
         ],
         "comboTag": [
           12,
-          25
+          28
         ],
         "PointEnter": 4
       },
@@ -1881,16 +1881,16 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          35,
-          38
+          38,
+          41
         ],
         "roundTag": [
-          29,
-          59
+          32,
+          62
         ],
         "comboTag": [
           13,
-          25
+          28
         ],
         "PointEnter": 4
       },
@@ -1929,20 +1929,20 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          37
+          40
         ],
         "roundTag": [
           10,
           17,
-          22,
-          58
+          25,
+          61
         ],
         "comboTag": [
           18,
           19,
-          83,
-          84,
-          87
+          86,
+          87,
+          90
         ],
         "PointEnter": 8
       },
@@ -1970,18 +1970,18 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          23
+          26
         ],
         "roundTag": [
           4,
           5,
           6,
           7,
-          25
+          28
         ],
         "comboTag": [
           12,
-          38
+          41
         ],
         "PointEnter": 6
       },
@@ -2007,13 +2007,13 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          24
+          27
         ],
         "roundTag": [
-          28
+          31
         ],
         "comboTag": [
-          30
+          33
         ],
         "PointEnter": 4
       },
@@ -2044,18 +2044,18 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          31,
-          69
+          34,
+          72
         ],
         "roundTag": [
           14,
           20,
-          22,
-          74
+          25,
+          77
         ],
         "comboTag": [
-          25,
-          93
+          28,
+          96
         ],
         "PointEnter": 8
       },
@@ -2083,15 +2083,15 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          47
+          50
         ],
         "roundTag": [
           2,
-          25
+          28
         ],
         "comboTag": [
           11,
-          53
+          56
         ],
         "PointEnter": 6
       },
@@ -2124,18 +2124,18 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          40
+          43
         ],
         "roundTag": [
-          28,
-          56,
-          57
+          31,
+          59,
+          60
         ],
         "comboTag": [
           13,
-          84,
-          86,
-          87
+          87,
+          89,
+          90
         ],
         "PointEnter": 6
       },
@@ -2165,7 +2165,7 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          23
+          26
         ],
         "roundTag": [
           4,
@@ -2173,12 +2173,12 @@ let Card :CardSeriesItem[] = [
           6,
           7,
           20,
-          22,
-          29
+          25,
+          32
         ],
         "comboTag": [
           21,
-          30
+          33
         ],
         "PointEnter": 8
       },
@@ -2206,15 +2206,15 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          31
+          34
         ],
         "roundTag": [
-          22,
-          29
+          25,
+          32
         ],
         "comboTag": [
           20,
-          38
+          41
         ],
         "PointEnter": 6
       },
@@ -2249,20 +2249,20 @@ let Card :CardSeriesItem[] = [
           "曼陀羅"
         ],
         "tag": [
-          24,
-          52
+          27,
+          55
         ],
         "roundTag": [
           8,
           18,
           19,
-          25
+          28
         ],
         "comboTag": [
-          30,
-          82,
-          86,
-          88
+          33,
+          85,
+          89,
+          91
         ],
         "PointEnter": 8
       },
@@ -2292,14 +2292,14 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          22
+          25
         ],
         "roundTag": [
           12,
           16
         ],
         "comboTag": [
-          59
+          62
         ],
         "PointEnter": 6
       },
@@ -2328,21 +2328,138 @@ let Card :CardSeriesItem[] = [
           ""
         ],
         "tag": [
-          31,
-          38
+          34,
+          41
         ],
         "roundTag": [
-          25,
-          72
+          28,
+          75
         ],
         "comboTag": [
           17,
-          25
+          28
         ],
         "PointEnter": 6
+      },
+      {
+        "id": 65,
+        "name": "枷鎖之下的無奈",
+        "rarity": 1,
+        "image": "/images/card/icon/1_65.png",
+        "instantEffect": [
+          "該回合增加 3 連擊 (Combo)"
+        ],
+        "roundEffect": [
+          "自身攻擊力提升 200%",
+          "場上位置不受「結界地型」技能影響"
+        ],
+        "comboEffect": [
+          "自身以 100% 攻擊力追打五屬性攻擊各 1 次",
+          "回合結束時，\n將單數橫行的符石轉化為暗強化符石，\n將雙數橫行的符石轉化為心強化符石"
+        ],
+        "PointMax": 4,
+        "PointEnter": 4,
+        "PointConsume": 2,
+        "PointGet": 2,
+        "tag": [
+          25
+        ],
+        "comboTag": [
+          62,
+          88,
+          89,
+          91
+        ],
+        "roundTag": [
+          28,
+          76
+        ],
+        "fullimage": "/images/card/image/1_65.png",
+        "keyword": [],
+        "spread": {
+          "image": "/images/card/spread/1_65.png",
+          "index": 2
+        }
+      },
+      {
+        "id": 66,
+        "name": "林間微光下的酣眠",
+        "rarity": 1,
+        "image": "/images/card/icon/1_66.png",
+        "instantEffect": [
+          "所有成員技能 CD -2"
+        ],
+        "roundEffect": [
+          "自身攻擊力提升 200%",
+          "自身無視「十字限盾」"
+        ],
+        "comboEffect": [
+          "敵人行動 CD +1",
+          "增加 100 連擊 (Combo)"
+        ],
+        "PointMax": 4,
+        "PointEnter": 4,
+        "PointConsume": 1,
+        "PointGet": 2,
+        "tag": [
+          55
+        ],
+        "comboTag": [
+          25,
+          33
+        ],
+        "roundTag": [
+          8,
+          28
+        ],
+        "fullimage": "/images/card/image/1_66.png",
+        "keyword": []
+      },
+      {
+        "id": 67,
+        "name": "不容褻瀆的公義",
+        "rarity": 3,
+        "image": "/images/card/icon/1_67.png",
+        "instantEffect": [
+          "所有成員技能 CD -3",
+          "提升 100% 龍脈儀能量"
+        ],
+        "roundEffect": [
+          "自身攻擊力提升 200%",
+          "自身無視指定減傷抗性敵技",
+          "自身無視「全版消除盾」",
+          "自身無視「力的印記」"
+        ],
+        "comboEffect": [
+          "自身技能 CD -5",
+          "自身無視「首消相同種類盾」",
+          "自身無視「首消不同種類盾」"
+        ],
+        "PointMax": 8,
+        "PointEnter": 8,
+        "PointConsume": 2,
+        "PointGet": 2,
+        "tag": [
+          26,
+          55
+        ],
+        "comboTag": [
+          23,
+          24,
+          41
+        ],
+        "roundTag": [
+          12,
+          14,
+          22,
+          28
+        ],
+        "fullimage": "/images/card/image/1_67.png",
+        "keyword": [
+          "梵帝岡"
+        ]
       }
     ]
   }
 ] ;
-
 export default Card;

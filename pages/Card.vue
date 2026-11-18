@@ -320,6 +320,14 @@
                                 added=true;
                             }
                         }
+
+                        //依效果敘述查詢
+                        if(
+                            [...c.instantEffect, ...c.roundEffect, ...c.comboEffect]
+                                .some((effect)=>effect.includes(keyword))
+                        ){
+                            added=true;
+                        }
                        
                         //依技能敘述查詢 三個都檢查
                         (["tag", "roundTag", "comboTag"] as const).forEach(tagType => {
