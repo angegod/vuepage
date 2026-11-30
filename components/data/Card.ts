@@ -2458,6 +2458,51 @@ let Card:CardSeriesItem[] = [
         "keyword": [
           "梵帝岡"
         ]
+      },
+      {
+        "id": 68,
+        "name": "永生的盡頭",
+        "rarity": 2,
+        "image": "/images/card/icon/1_68.png",
+        "instantEffect": [
+          "自身增加 3 回合神選狀態",
+          "自身為神族成員，自身技能 EP +3",
+          "自身為龍族成員，自身技能 CD -3"
+        ],
+        "roundEffect": [
+          "回復 10000000 點生命力",
+          "迴避每個敵人的首次攻擊"
+        ],
+        "comboEffect": [
+          "\t回合結束時，\n將單數直行的符石轉化為光強化符石，\n將雙數直行的符石轉化為木強化符石",
+          "自身以 100% 攻擊力追打五屬性攻擊各 1 次"
+        ],
+        "PointMax": 6,
+        "PointEnter": 6,
+        "PointConsume": 2,
+        "PointGet": 2,
+        "tag": [
+          40,
+          46,
+          49
+        ],
+        "comboTag": [
+          86,
+          87,
+          90
+        ],
+        "roundTag": [
+          30,
+          32
+        ],
+        "fullimage": "/images/card/image/1_68.png",
+        "keyword": [
+          "伊登牌"
+        ],
+        "spread": {
+          "image": "/images/card/spread/1_68.png",
+          "index": 1
+        }
       }
     ]
   }
